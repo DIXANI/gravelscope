@@ -12,14 +12,13 @@
 - https://gravelscope.website/guides/extra-gravel-allowance/ — Choosing an extra gravel allowance.
 - https://gravelscope.website/guides/gravel-cost/ — Estimating gravel project cost.
 - https://gravelscope.website/guides/gravel-types/ — Types of gravel, sizes and sub-base grades.
-- https://gravelscope.website/guides/10x10-gravel-calculator/ — Gravel needed for a 10x10 area.
-- https://gravelscope.website/guides/10x12-gravel-calculator/ — Gravel needed for a 10x12 area.
-- https://gravelscope.website/guides/20x20-gravel-calculator/ — Gravel needed for a 20x20 area.
+- https://gravelscope.website/guides/gravel-calculator-by-size/ — Gravel quantities for 10×10, 10×12, 12×12, 10×20, 20×20 and 20×40 areas.
 - https://gravelscope.website/guides/pea-gravel-calculator/ — Pea gravel quantities in yards, tons and bags.
 - https://gravelscope.website/guides/driveway-gravel-calculator/ — Driveway gravel calculator for sub-base and surface layers.
 
 ## Information
 - https://gravelscope.website/about/
+- https://gravelscope.website/author/
 - https://gravelscope.website/disclaimer/
 
 ## Policies

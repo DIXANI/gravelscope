@@ -430,3 +430,18 @@ details p{margin-top:0;padding-bottom:12px;color:var(--body-c)}
   .consent-actions{justify-content:stretch}
   .consent-btn{flex:1 1 auto;min-height:44px}
 }
+
+/* ---------- Guide & material figures ---------- */
+.guide-figure{margin:24px 0;border:1px solid var(--line);border-radius:var(--radius-md);overflow:hidden;background:var(--surface)}
+.guide-figure img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
+.guide-figure.diagram img{object-fit:contain;max-height:none;background:#fafafa;padding:8px}
+.guide-figure figcaption{padding:10px 14px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);line-height:1.5}
+.guide-figure figcaption a{color:var(--link);text-decoration:underline;text-underline-offset:2px}
+.material-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+.material-card{border:1px solid var(--line);border-radius:var(--radius-md);overflow:hidden;background:var(--surface);margin:0}
+.material-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.material-card figcaption{padding:12px 14px;font-size:13px;color:var(--body-c);border-top:1px solid var(--line);line-height:1.5}
+.material-card figcaption strong{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}
+@media (max-width:620px){
+  .material-gallery{grid-template-columns:1fr}
+}

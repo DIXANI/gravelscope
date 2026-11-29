@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 360" role="img" aria-labelledby="diagram-title diagram-desc">
+  <title id="diagram-title">Gravel Driveway Cross-Section Diagram</title>
+  <desc id="diagram-desc">Diagram showing three typical gravel driveway layers: 2 to 3 inch angular surface gravel at the top, 4 to 6 inch compacted crushed-stone base in the middle, optional geotextile fabric, and compacted native subgrade soil at the bottom.</desc>
+  <rect width="840" height="360" fill="#fafafa" rx="12"/>
+  <text x="420" y="34" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="16" font-weight="600" fill="#171717">Typical Two-Layer Gravel Driveway Cross-Section</text>
+
+  <!-- Layer 1: Surface Gravel -->
+  <rect x="60" y="64" width="520" height="58" fill="#d6d3cd" stroke="#8f8f8f" stroke-width="1.5"/>
+  <text x="320" y="90" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="600" fill="#171717">Surface Layer (14–20 mm / 3/4" Angular Crushed Stone)</text>
+  <text x="320" y="109" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#4d4d4d">Wearing course — sheds water and resists tire rutting</text>
+  <line x1="600" y1="64" x2="620" y2="64" stroke="#171717" stroke-width="1.5"/>
+  <line x1="600" y1="122" x2="620" y2="122" stroke="#171717" stroke-width="1.5"/>
+  <line x1="610" y1="64" x2="610" y2="122" stroke="#171717" stroke-width="1.5"/>
+  <text x="632" y="97" font-family="ui-monospace,monospace" font-size="13" font-weight="600" fill="#171717">2–3 in (50–75 mm)</text>
+
+  <!-- Layer 2: Compacted Base / Sub-base -->
+  <rect x="60" y="122" width="520" height="96" fill="#b8b3aa" stroke="#737373" stroke-width="1.5"/>
+  <text x="320" y="164" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="600" fill="#171717">Compacted Base / Sub-Base (MOT Type 1 or #57 / Crusher Run)</text>
+  <text x="320" y="185" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#262626">Load-bearing platform — compacted in lifts before surface stone</text>
+  <line x1="600" y1="122" x2="620" y2="122" stroke="#171717" stroke-width="1.5"/>
+  <line x1="600" y1="218" x2="620" y2="218" stroke="#171717" stroke-width="1.5"/>
+  <line x1="610" y1="122" x2="610" y2="218" stroke="#171717" stroke-width="1.5"/>
+  <text x="632" y="174" font-family="ui-monospace,monospace" font-size="13" font-weight="600" fill="#171717">4–6 in (100–150 mm)</text>
+
+  <!-- Geotextile separator line -->
+  <line x1="60" y1="222" x2="580" y2="222" stroke="#c8913f" stroke-width="3" stroke-dasharray="8 4"/>
+  <text x="632" y="226" font-family="ui-monospace,monospace" font-size="12" fill="#8f5b14">Geotextile fabric (optional)</text>
+
+  <!-- Layer 3: Compacted Subgrade -->
+  <rect x="60" y="226" width="520" height="80" fill="#8d7b68" stroke="#5c4f42" stroke-width="1.5"/>
+  <text x="320" y="264" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="600" fill="#ffffff">Compacted Native Subgrade Soil</text>
+  <text x="320" y="284" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#f2f2f2">Topsoil stripped; graded for drainage away from structures</text>
+  <text x="632" y="270" font-family="ui-monospace,monospace" font-size="12" fill="#4d4d4d">Excavated &amp; compacted</text>
+
+  <text x="420" y="338" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#737373">Planning diagram only — heavy vehicles or soft clay soils may require a deeper sub-base per local contractor guidance.</text>
+</svg>
